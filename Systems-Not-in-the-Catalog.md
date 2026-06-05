@@ -47,25 +47,19 @@ exists is restricted to a vetted group rather than the general public.
 - **Korea Meteorological Administration (KMA)** — KMA runs operational systems (including
   the Korean Integrated Model, KIM), but no known reliable open data source distributes
   the gridded output to the public.
-- **Japan Meteorological Agency (JMA)** — see the dedicated note below; the GSM entry is
-  being removed for this reason.
+- **Japan Meteorological Agency (JMA)** — see the dedicated note below; the GSM entry was
+  removed for this reason.
 
-### JMA (and the removal of the GSM entry)
+### JMA (and the removed GSM entry)
 
-JMA runs major operational models (GSM, MSM, and others), and a **GSM entry currently
-exists in the catalog**. It is being **removed**, because the only public distribution
+JMA runs major operational models (GSM, MSM, and others). A **GSM entry was previously
+included in the catalog and has now been removed**, because the only public distribution
 channel JMA points to is the **WMO GISC Tokyo** service, and access to it is restricted to
 **employees of a National Meteorological and/or Hydrological Service** — not the general
 public. A vetted-eligibility gate of this kind is an approval gate under the scope rules,
 so it does not count as open access. Open-Meteo, which serves JMA model output, likewise
 confirms the underlying data is not openly accessible despite the model being usable
 through their service.
-
-> **Flag for the README:** the main README currently lists *"JMA's GISC Tokyo service"*
-> among free-registration examples that are *not* paywalls. Given the NMHS-employee
-> restriction, that line is inconsistent with this determination and should be revised —
-> GISC Tokyo is an eligibility-gated channel, not simple free registration. Worth confirming
-> before the README is next updated.
 
 If JMA publishes (or already publishes) a genuinely public open-data channel for GSM/MSM
 gridded output, this decision should be revisited — please open an issue.
