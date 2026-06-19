@@ -38,6 +38,19 @@ structure. This fails the scope rule regardless of data quality.
 
 ---
 
+## Approval-gated or restricted distribution
+
+Data may exist, but it is not freely downloadable — access requires individual approval,
+per-request handling, or membership of a restricted group, and may carry fees. A gate of
+this kind fails the scope rule even when no money changes hands.
+
+- **SENAMHI (Peru)** — the National Meteorology and Hydrology Service runs WRF- and
+  ETA-based configurations, but distribution is **internal-only**; any external access is
+  granted case-by-case on approval and may involve fees. No open, permanent download channel
+  exists. *Confirmed by direct inquiry to the agency (2026).*
+
+---
+
 ## No known open distribution channel
 
 The agency runs operational models, but no reliable, openly accessible source for the
@@ -77,6 +90,27 @@ to, regardless of how good the forecasts are.
 - **National Meteorological Institute of Costa Rica (IMN — Instituto Meteorológico
   Nacional)** — forecast output is provided as visual graphics only; no downloadable data
   files have been identified.
+
+---
+
+## Open access in progress
+
+These services do not currently distribute open data, but have indicated — in direct
+correspondence — some intent or movement toward it. They are listed here for transparency
+and will be **moved into the catalog if and when a permanent open channel goes live**,
+rather than being treated as settled exclusions. Inclusion here is not a guarantee that
+open access will materialize.
+
+- **ANM (Romania)** — the National Meteorological Administration runs the ACCORD-family
+  ALADIN / ALARO models. ANM confirmed that open access is **not yet available but actively
+  in progress**. Pending the launch of that channel; revisit at the next review.
+  *Per direct inquiry to the agency (2026).*
+- **DMC (Chile)** — the Dirección Meteorológica de Chile runs WRF-based operational
+  forecasts but **currently has no platform or technical infrastructure** to distribute the
+  gridded output (GRIB, NetCDF, or equivalent) for download or automated processing. DMC
+  indicated it **hopes to advance initiatives** toward greater availability to the research
+  and development community in future, but gave no commitment or timeline. *Per direct
+  inquiry to the agency (2026).*
 
 ---
 
