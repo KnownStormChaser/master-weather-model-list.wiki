@@ -18,7 +18,7 @@ moves from this page into the catalog. **If you know of an open, downloadable da
 for any system listed here, please [open an issue](../issues)** — corrections are exactly
 how this list stays accurate.
 
-*Last reviewed: June 2026.*
+*Last reviewed: December 2026.*
 
 ---
 
@@ -48,6 +48,12 @@ this kind fails the scope rule even when no money changes hands.
   ETA-based configurations, but distribution is **internal-only**; any external access is
   granted case-by-case on approval and may involve fees. No open, permanent download channel
   exists. *Confirmed by direct inquiry to the agency (2026).*
+- **Korea Meteorological Administration (KMA)** — KMA runs operational systems (including
+  the Korean Integrated Model, KIM). Its open-data portal, the **KMA API Hub**, requires
+  identity verification with a **South Korean phone number** to register, so users outside
+  South Korea cannot create an account or download data. An eligibility gate of this kind
+  is a restricted channel under the scope rules, not open access. *Confirmed by direct
+  inquiry to the agency (2026).*
 
 ---
 
@@ -57,9 +63,6 @@ The agency runs operational models, but no reliable, openly accessible source fo
 gridded data has been identified — either none is published, or the only channel that
 exists is restricted to a vetted group rather than the general public.
 
-- **Korea Meteorological Administration (KMA)** — KMA runs operational systems (including
-  the Korean Integrated Model, KIM), but no known reliable open data source distributes
-  the gridded output to the public.
 - **Japan Meteorological Agency (JMA)** — see the dedicated note below; the GSM entry was
   removed for this reason.
 
@@ -111,6 +114,14 @@ open access will materialize.
   indicated it **hopes to advance initiatives** toward greater availability to the research
   and development community in future, but gave no commitment or timeline. *Per direct
   inquiry to the agency (2026).*
+- **HNMS (Greece)** — the Hellenic National Meteorological Service runs the ICON-GR
+  limited-area model at 2.5 km. HNMS confirmed that its forecast data is **not yet publicly
+  available in machine-readable form**, but arrangements for public dissemination are being
+  developed, taking Commission Implementing Regulation (EU) 2023/138 (high-value datasets)
+  into account. Some model data is **anticipated to become public during 2027**; licensing
+  and access terms will be announced once finalised. The planned scope covers current
+  forecasts rather than an archive of past runs. *Per direct inquiry to the agency
+  (December 2026).*
 
 ---
 
