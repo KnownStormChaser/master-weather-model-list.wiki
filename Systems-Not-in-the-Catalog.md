@@ -35,6 +35,27 @@ structure. This fails the scope rule regardless of data quality.
   consortium, and the joint **MEPS** output it co-produces *is* in the catalog — filed
   under MET Norway (see [`meps.md`](../blob/main/models/nwp_models/regional/norway/meps.md)).
   What is excluded here is SMHI's separately distributed data, not its MetCoOp contribution.
+- **Earth Sciences New Zealand (formerly NIWA)** — raw gridded output from the NWP systems
+  previously run under the NIWA brand (NZCSM, NZLAM and related systems) can be supplied,
+  but only on a **commercial basis**, and likely at significant cost; NWP data is sold
+  commercially in New Zealand. NIWA merged with GNS Science to form Earth Sciences New
+  Zealand in July 2025. *Confirmed by direct inquiry to the agency (2026).*
+- **MetService (New Zealand)** — MetService runs its own WRF configurations for New
+  Zealand. The output is available **only under a fee-based commercial contract**, whether
+  or not the intended use is commercial. None of the WRF output is released under an open
+  licence or made free for non-commercial use. *Confirmed by direct inquiry to the agency
+  (2026).*
+- **LVĢMC (Latvia)** — the Latvian Environment, Geology and Meteorology Centre does **not
+  run a separate NWP model of its own**. Its short-range forecasts are based on **MetCoOp**
+  (LVĢMC is a member), and its medium- and longer-range forecasts mainly on ECMWF output,
+  all post-processed locally. What it publishes on Latvia's Open Data Portal
+  ([data.gov.lv](https://data.gov.lv/dati/lv/organization/lvgmc)) under the EU Open Data
+  Directive is **post-processed spatial and point forecasts in CSV**, not raw model output.
+  Georeferenced forecast data in other formats is available only under commercial
+  agreements. *Note:* the MetCoOp **MEPS** output that LVĢMC's short-range forecasts are
+  based on *is* in the catalog, filed under MET Norway (see
+  [`meps.md`](../blob/main/models/nwp_models/regional/norway/meps.md)). *Confirmed by
+  direct inquiry to the agency (2026).*
 
 ---
 
@@ -54,6 +75,12 @@ this kind fails the scope rule even when no money changes hands.
   South Korea cannot create an account or download data. An eligibility gate of this kind
   is a restricted channel under the scope rules, not open access. *Confirmed by direct
   inquiry to the agency (2026).*
+- **University of Washington — Pacific Northwest WRF (UW WRF-GFS)** — the UW Atmospheric
+  Sciences regional WRF forecasts are run for the **Northwest Modeling Consortium**, and
+  gridded output is available **only to consortium members**. The BUFKIT files and
+  on-the-fly tools also require credentials. The forecast graphics are publicly viewable,
+  but graphics alone are out of scope. *Confirmed by direct inquiry to the model
+  developers (2026).*
 
 ---
 
@@ -65,6 +92,15 @@ exists is restricted to a vetted group rather than the general public.
 
 - **Japan Meteorological Agency (JMA)** — see the dedicated note below; the GSM entry was
   removed for this reason.
+- **Meteorological Service Singapore (MSS)** — MSS runs **SINGV**, a limited-area
+  configuration of the Met Office Unified Model developed with the Met Office. Raw gridded
+  SINGV output is **not publicly provided**, and there are **no current plans** to provide
+  it. *Note:* the Centre for Climate Research Singapore's **V3 downscaled climate
+  projections** (produced with SINGV-RCM for the Third National Climate Change Study) are a
+  separate product. They are distributed as daily and monthly NetCDF through a beta portal
+  with free registration and a monthly download quota, under the Singapore Open Data
+  Licence v1. They are climate projections, not SINGV forecast output, and are not covered
+  by this entry. *Confirmed by direct inquiry to the agency (2026).*
 
 ### JMA (and the removed GSM entry)
 
@@ -122,6 +158,15 @@ open access will materialize.
   and access terms will be announced once finalised. The planned scope covers current
   forecasts rather than an archive of past runs. *Per direct inquiry to the agency
   (December 2026).*
+- **SMN (Mexico)** — the Servicio Meteorológico Nacional runs **WRF v4.2 at 7 km**
+  in-house. There is currently **no API, FTP server, or dedicated download site** for the
+  raw model output (NetCDF or GRIB). SMN said it is **developing an API** to give access to
+  its numerical products in future, but gave no timeline. For now, the only gridded product
+  SMN publishes is a set of **24-hour accumulated precipitation rasters for the next 5
+  days**, free to download from the
+  [SMN raster page](https://smn.conagua.gob.mx/es/modelos-de-pronostico-numerico/raster).
+  The only licence condition is crediting "Servicio Meteorológico Nacional (SMN) - México".
+  *Per direct inquiry to the agency (2026).*
 
 ---
 
